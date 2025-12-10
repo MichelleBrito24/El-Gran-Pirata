@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d0nsd533s8sry"
+path="res://.godot/imported/Ataque Enemigo.mp3-7da6f94a4157ac6abe3a724ad5badd36.mp3str"
+
+[deps]
+
+source_file="res://Sonido/Ataque Enemigo.mp3"
+dest_files=["res://.godot/imported/Ataque Enemigo.mp3-7da6f94a4157ac6abe3a724ad5badd36.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

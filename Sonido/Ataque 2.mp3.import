@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://li66xql4y2i7"
+path="res://.godot/imported/Ataque 2.mp3-0f540488c115d89c3878033fbe844f73.mp3str"
+
+[deps]
+
+source_file="res://Sonido/Ataque 2.mp3"
+dest_files=["res://.godot/imported/Ataque 2.mp3-0f540488c115d89c3878033fbe844f73.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

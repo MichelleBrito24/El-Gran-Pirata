@@ -1,0 +1,259 @@
+[gd_scene load_steps=49 format=3 uid="uid://bwsjp8wwuhuq7"]
+
+[ext_resource type="Script" uid="uid://pk0ou321o83h" path="res://Enemigos/enemy_bald_pirate.gd" id="1_3lvpq"]
+[ext_resource type="Texture2D" uid="uid://c6fxnbajmo6sj" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/1.png" id="1_105ap"]
+[ext_resource type="Texture2D" uid="uid://qpe0fqjv263y" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/2.png" id="2_3lvpq"]
+[ext_resource type="Texture2D" uid="uid://cayhyt0d4d27g" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/3.png" id="3_14r47"]
+[ext_resource type="Texture2D" uid="uid://bk34u4vhgi88p" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/4.png" id="4_k3cyp"]
+[ext_resource type="Texture2D" uid="uid://dy5ax13sjjwhm" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/5.png" id="5_lrmps"]
+[ext_resource type="Texture2D" uid="uid://bkew7oxbjd3rv" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/6.png" id="6_84stn"]
+[ext_resource type="Texture2D" uid="uid://lxuwyhu572q2" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/7.png" id="7_8x8wn"]
+[ext_resource type="Texture2D" uid="uid://cblbwn5b1pl4y" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/8.png" id="8_bbloj"]
+[ext_resource type="Texture2D" uid="uid://crqlst4g61mw8" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/9.png" id="9_yy1bp"]
+[ext_resource type="Texture2D" uid="uid://bew0cl0104l17" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/10.png" id="10_bj1qg"]
+[ext_resource type="Texture2D" uid="uid://d1j1fiqpsrni7" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/11.png" id="11_w8v1r"]
+[ext_resource type="Texture2D" uid="uid://crpukdewb3d4a" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/12.png" id="12_ycu02"]
+[ext_resource type="Texture2D" uid="uid://bhj6k43b2jj86" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/13.png" id="13_xkvam"]
+[ext_resource type="Texture2D" uid="uid://ba8e24ie3yeqi" path="res://Sprites/2-Enemy-Bald Pirate/2-Run/14.png" id="14_2tb8t"]
+[ext_resource type="Texture2D" uid="uid://btt8tmvp6sq3s" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/1.png" id="15_us15s"]
+[ext_resource type="Texture2D" uid="uid://ckwe326kdm3eu" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/20.png" id="16_6onwq"]
+[ext_resource type="Texture2D" uid="uid://c4wbxsm7xexo4" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/21.png" id="17_c40ai"]
+[ext_resource type="Texture2D" uid="uid://8xd0nmhi8yp1" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/22.png" id="18_vgrqv"]
+[ext_resource type="Texture2D" uid="uid://iyne8pe3dktw" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/24.png" id="19_o0log"]
+[ext_resource type="Texture2D" uid="uid://dnonluxrwscys" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/33.png" id="20_8onlb"]
+[ext_resource type="Texture2D" uid="uid://0vrw7nscyc10" path="res://Sprites/2-Enemy-Bald Pirate/1-Idle/34.png" id="21_1esg6"]
+[ext_resource type="Texture2D" uid="uid://csk3v6u8vwm2n" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/1.png" id="22_8n3hv"]
+[ext_resource type="Texture2D" uid="uid://b1au0k407jspm" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/2.png" id="23_mub6u"]
+[ext_resource type="Texture2D" uid="uid://ds2vhmo3kjymd" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/5.png" id="24_fo7qx"]
+[ext_resource type="Texture2D" uid="uid://jqc3rx4yuuus" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/6.png" id="25_23q5h"]
+[ext_resource type="Texture2D" uid="uid://bovcnkoll2jax" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/7.png" id="26_4rw6n"]
+[ext_resource type="Texture2D" uid="uid://ba6hmv5js2hpj" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/8.png" id="27_wcdk0"]
+[ext_resource type="Texture2D" uid="uid://cvjthk0qh5nce" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/9.png" id="28_ywi3l"]
+[ext_resource type="Texture2D" uid="uid://bstoui4k10yu" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/10.png" id="29_fll0t"]
+[ext_resource type="Texture2D" uid="uid://b4re2wqocr760" path="res://Sprites/2-Enemy-Bald Pirate/7-Attack/12.png" id="30_expu1"]
+[ext_resource type="Texture2D" uid="uid://bgt22bdgaab5r" path="res://Sprites/2-Enemy-Bald Pirate/8-Hit/1.png" id="31_udh0x"]
+[ext_resource type="Texture2D" uid="uid://cqmvg31dqmsdr" path="res://Sprites/2-Enemy-Bald Pirate/8-Hit/4.png" id="32_gvewe"]
+[ext_resource type="Texture2D" uid="uid://bl1a8hdsj4qq4" path="res://Sprites/2-Enemy-Bald Pirate/8-Hit/6.png" id="33_1pvmr"]
+[ext_resource type="Texture2D" uid="uid://bveghhhkbhi7r" path="res://Sprites/2-Enemy-Bald Pirate/8-Hit/7.png" id="34_oayni"]
+[ext_resource type="Texture2D" uid="uid://exo14h0myj24" path="res://Sprites/2-Enemy-Bald Pirate/8-Hit/8.png" id="35_civhr"]
+[ext_resource type="Texture2D" uid="uid://ctf2llcs2nnxm" path="res://Sprites/2-Enemy-Bald Pirate/9-Dead Hit/1.png" id="36_pfj0l"]
+[ext_resource type="Texture2D" uid="uid://csfuicndftjih" path="res://Sprites/2-Enemy-Bald Pirate/9-Dead Hit/4.png" id="37_ljkap"]
+[ext_resource type="Texture2D" uid="uid://c2lpy4ryxlu3k" path="res://Sprites/2-Enemy-Bald Pirate/9-Dead Hit/6.png" id="38_fkxtw"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_45m8l"]
+radius = 15.0
+height = 62.0
+
+[sub_resource type="Animation" id="Animation_vq6u3"]
+resource_name = "Attack"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.4, 0.5, 0.6, 0.7, 0.79999995),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("22_8n3hv"), ExtResource("23_mub6u"), ExtResource("24_fo7qx"), ExtResource("25_23q5h"), ExtResource("26_4rw6n"), ExtResource("27_wcdk0"), ExtResource("28_ywi3l"), ExtResource("29_fll0t"), ExtResource("30_expu1")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.4666667, 0.56666666, 0.6666667, 0.79999995),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0, 0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_guocw"]
+resource_name = "Dead Hit"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [ExtResource("36_pfj0l"), ExtResource("37_ljkap"), ExtResource("38_fkxtw")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_xiee6"]
+resource_name = "Hit"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("31_udh0x"), ExtResource("32_gvewe"), ExtResource("33_1pvmr"), ExtResource("34_oayni"), ExtResource("35_civhr")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_2fd0r"]
+resource_name = "Idle"
+length = 0.7
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998, 0.5, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("15_us15s"), ExtResource("16_6onwq"), ExtResource("17_c40ai"), ExtResource("18_vgrqv"), ExtResource("19_o0log"), ExtResource("20_8onlb"), ExtResource("21_1esg6")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998, 0.5, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_pir8v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_105ap")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_hc0x5"]
+resource_name = "Run"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998, 0.5, 0.6, 0.7, 0.79999995, 0.9, 1, 1.1, 1.2, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_105ap"), ExtResource("2_3lvpq"), ExtResource("3_14r47"), ExtResource("4_k3cyp"), ExtResource("5_lrmps"), ExtResource("6_84stn"), ExtResource("7_8x8wn"), ExtResource("8_bbloj"), ExtResource("9_yy1bp"), ExtResource("10_bj1qg"), ExtResource("11_w8v1r"), ExtResource("12_ycu02"), ExtResource("13_xkvam"), ExtResource("14_2tb8t")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.4666667, 0.56666666, 0.6666667, 0.76666665, 0.8666667, 0.9666667, 1.0666667, 1.1666666, 1.2666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jn8vt"]
+_data = {
+&"Attack": SubResource("Animation_vq6u3"),
+&"Dead Hit": SubResource("Animation_guocw"),
+&"Hit": SubResource("Animation_xiee6"),
+&"Idle": SubResource("Animation_2fd0r"),
+&"RESET": SubResource("Animation_pir8v"),
+&"Run": SubResource("Animation_hc0x5")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14r47"]
+size = Vector2(44, 63)
+
+[node name="Enemy Bald Pirate" type="CharacterBody2D"]
+collision_layer = 4
+script = ExtResource("1_3lvpq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_105ap")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, 4)
+shape = SubResource("CapsuleShape2D_45m8l")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_jn8vt")
+}
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+
+[node name="AttackHitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox"]
+position = Vector2(-3, 2.5)
+shape = SubResource("RectangleShape2D_14r47")
+
+[node name="DamageTimer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="AttackHitbox" to="." method="_on_attack_hitbox_body_entered"]
+[connection signal="body_exited" from="AttackHitbox" to="." method="_on_attack_hitbox_body_exited"]
+[connection signal="timeout" from="DamageTimer" to="." method="_on_damage_timer_timeout"]

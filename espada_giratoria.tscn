@@ -1,0 +1,94 @@
+[gd_scene load_steps=10 format=3 uid="uid://dfnt76m7f3a7u"]
+
+[ext_resource type="Script" uid="uid://b3y4qqi4xecoo" path="res://espada_giratoria.gd" id="1_i8njw"]
+[ext_resource type="Texture2D" uid="uid://wwh25khy7mtv" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/22-Sword Spinning/Sword Spinning 01.png" id="1_unpq1"]
+[ext_resource type="Texture2D" uid="uid://bccd0vfjprmvq" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/22-Sword Spinning/Sword Spinning 02.png" id="2_i8njw"]
+[ext_resource type="Texture2D" uid="uid://b2jsnh4i04fjk" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/22-Sword Spinning/Sword Spinning 03.png" id="3_8qy3j"]
+[ext_resource type="Texture2D" uid="uid://bet2k45kge5g" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/22-Sword Spinning/Sword Spinning 04.png" id="4_hqs1h"]
+
+[sub_resource type="Animation" id="Animation_e5ui6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_unpq1")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_soyex"]
+resource_name = "Spin"
+length = 0.3
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334, 0.23333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_unpq1"), ExtResource("2_i8njw"), ExtResource("3_8qy3j"), ExtResource("4_hqs1h")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334, 0.23333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oakec"]
+_data = {
+&"RESET": SubResource("Animation_e5ui6"),
+&"Spin": SubResource("Animation_soyex")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6xntg"]
+
+[node name="EspadaGiratoria" type="Area2D"]
+z_index = 3
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_i8njw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 10
+texture = ExtResource("1_unpq1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_oakec")
+}
+autoplay = "Spin"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_6xntg")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

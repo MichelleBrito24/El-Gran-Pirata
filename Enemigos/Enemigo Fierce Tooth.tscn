@@ -1,0 +1,188 @@
+[gd_scene load_steps=24 format=3 uid="uid://dx0u6nkmx65uk"]
+
+[ext_resource type="Script" uid="uid://bu8iqwdmbqv5d" path="res://Enemigos/enemigo_fierce_tooth.gd" id="1_46ydu"]
+[ext_resource type="Texture2D" uid="uid://cdnmj3mfhnrw3" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 01.png" id="1_m1kew"]
+[ext_resource type="Texture2D" uid="uid://droj8h27ijqnn" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 02.png" id="2_46ydu"]
+[ext_resource type="Texture2D" uid="uid://bqrfy7cts3kf6" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 03.png" id="3_h1fjs"]
+[ext_resource type="Texture2D" uid="uid://l2rlf1k7mato" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 04.png" id="4_rm8kr"]
+[ext_resource type="Texture2D" uid="uid://dba2cotjq4s2" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 05.png" id="5_qkopt"]
+[ext_resource type="Texture2D" uid="uid://22wthvqw2e5q" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/02-Run/Run 06.png" id="6_ota2o"]
+[ext_resource type="Texture2D" uid="uid://cghk2adi6ocjq" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/08-Hit/Hit 01.png" id="7_toe7p"]
+[ext_resource type="Texture2D" uid="uid://8qyyk3bbmbkp" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/08-Hit/Hit 02.png" id="8_50ow6"]
+[ext_resource type="Texture2D" uid="uid://djtuxduhei30b" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/08-Hit/Hit 03.png" id="9_dek8p"]
+[ext_resource type="Texture2D" uid="uid://d1vw2sd8catmf" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/08-Hit/Hit 04.png" id="10_hhady"]
+[ext_resource type="Texture2D" uid="uid://cco0st10i4eh7" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/09-Dead Hit/Dead Hit 01.png" id="11_1gfr4"]
+[ext_resource type="Texture2D" uid="uid://c5h2p4gv0pdii" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/09-Dead Hit/Dead Hit 02.png" id="12_2tmi1"]
+[ext_resource type="Texture2D" uid="uid://dw5t8wikwkex6" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/09-Dead Hit/Dead Hit 03.png" id="13_n6jdy"]
+[ext_resource type="Texture2D" uid="uid://baeybsexr7m2q" path="res://Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/09-Dead Hit/Dead Hit 04.png" id="14_ni8l8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rm8kr"]
+size = Vector2(20, 17)
+
+[sub_resource type="Animation" id="Animation_jb620"]
+resource_name = "Dead Hit"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("11_1gfr4"), ExtResource("12_2tmi1"), ExtResource("13_n6jdy"), ExtResource("14_ni8l8")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_53w7n"]
+resource_name = "Hit"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("7_toe7p"), ExtResource("8_50ow6"), ExtResource("9_dek8p"), ExtResource("10_hhady")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_qkxpn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_m1kew")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_nft8j"]
+resource_name = "Run"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_m1kew"), ExtResource("2_46ydu"), ExtResource("3_h1fjs"), ExtResource("4_rm8kr"), ExtResource("5_qkopt"), ExtResource("6_ota2o")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.4666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tpou5"]
+_data = {
+&"Dead Hit": SubResource("Animation_jb620"),
+&"Hit": SubResource("Animation_53w7n"),
+&"RESET": SubResource("Animation_qkxpn"),
+&"Run": SubResource("Animation_nft8j")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_46ydu"]
+size = Vector2(39, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h1fjs"]
+size = Vector2(25.75, 12.5)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+collision_layer = 4
+script = ExtResource("1_46ydu")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_m1kew")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_rm8kr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_tpou5")
+}
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+target_position = Vector2(-19, 13)
+
+[node name="AttackHitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox"]
+position = Vector2(-0.5, 4)
+shape = SubResource("RectangleShape2D_46ydu")
+
+[node name="AreaCabeza" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaCabeza"]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_h1fjs")
+
+[node name="DamageTimer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="AttackHitbox" to="." method="_on_attack_hitbox_body_entered"]
+[connection signal="body_exited" from="AttackHitbox" to="." method="_on_attack_hitbox_body_exited"]
+[connection signal="body_entered" from="AreaCabeza" to="." method="_on_area_cabeza_body_entered"]
+[connection signal="timeout" from="DamageTimer" to="." method="_on_damage_timer_timeout"]

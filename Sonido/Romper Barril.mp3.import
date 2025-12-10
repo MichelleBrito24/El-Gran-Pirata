@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c80u8l5sllpem"
+path="res://.godot/imported/Romper Barril.mp3-1b4ddbe2b50df924d9149d4f7a2ea9f7.mp3str"
+
+[deps]
+
+source_file="res://Sonido/Romper Barril.mp3"
+dest_files=["res://.godot/imported/Romper Barril.mp3-1b4ddbe2b50df924d9149d4f7a2ea9f7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

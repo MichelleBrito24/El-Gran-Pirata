@@ -1,0 +1,284 @@
+[gd_scene load_steps=16 format=3 uid="uid://cpnjlsi07fahm"]
+
+[ext_resource type="Script" uid="uid://bf6f63lael8yb" path="res://menu.gd" id="1_4hy44"]
+[ext_resource type="Texture2D" uid="uid://63c0fdntpfmk" path="res://08. movimiento/sprites/background.jpg" id="1_mae5d"]
+[ext_resource type="FontFile" uid="uid://dv018j2toe7uc" path="res://Fuente de letra/Minecraft.ttf" id="2_4hy44"]
+[ext_resource type="FontFile" uid="uid://bsd8vqghsn1em" path="res://Fuente de letra/04B_30__.TTF" id="3_ytr4m"]
+[ext_resource type="AudioStream" uid="uid://bwoaje8g30vko" path="res://Music/music de fondo.mp3" id="5_ytr4m"]
+[ext_resource type="Script" uid="uid://bk1cg3qvm4a" path="res://control_de_audio.gd" id="6_l48gv"]
+[ext_resource type="Script" uid="uid://dq17hj6ivnq8u" path="res://control_de_pantalla_completa.gd" id="7_ecwwl"]
+[ext_resource type="Script" uid="uid://b0y4ehmk8ro5a" path="res://control_de_escala.gd" id="8_kk3ma"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l48gv"]
+texture = ExtResource("1_mae5d")
+modulate_color = Color(0.2715011, 0.2715011, 0.2715011, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vsb4k"]
+bg_color = Color(18.892157, 18.892157, 18.892157, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 9
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mae5d"]
+bg_color = Color(10.549504, 10.549503, 10.549503, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 9
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
+bg_color = Color(10.505694, 10.505694, 10.505694, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 9
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mae5d"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_ytr4m"]
+color = Color(1, 1, 1, 1)
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_l48gv"]
+color = Color(0, 0.6509804, 0.32941177, 1)
+thickness = 6
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4hy44")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_l48gv")
+
+[node name="Boton principal" type="VBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.25
+offset_top = -51.0
+offset_right = 114.25
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 9
+
+[node name="Inicio" type="Button" parent="Boton principal"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_4hy44")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mae5d")
+text = "Iniciar"
+
+[node name="Opciones" type="Button" parent="Boton principal"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_4hy44")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mae5d")
+text = "Opciones"
+
+[node name="Salir" type="Button" parent="Boton principal"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_4hy44")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mae5d")
+text = "Salir"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -201.0
+offset_top = 37.0
+offset_right = 201.0
+offset_bottom = 73.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_ytr4m")
+theme_override_font_sizes/font_size = 35
+text = "El Gran Pirata"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_ytr4m")
+autoplay = true
+bus = &"Music"
+
+[node name="Opcion" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -151.0
+offset_top = -93.5
+offset_right = 151.0
+offset_bottom = 135.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Opcion"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 14.0
+offset_bottom = 42.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "Opciones"
+horizontal_alignment = 1
+
+[node name="Atras" type="Button" parent="Opcion"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -57.0
+offset_right = 99.0
+offset_bottom = -21.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_4hy44")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mae5d")
+text = "Atras"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Opcion"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -96.1405
+offset_top = -64.239685
+offset_right = 93.8595
+offset_bottom = 21.760315
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Volumen Music" type="HBoxContainer" parent="Opcion/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="Label" type="Label" parent="Opcion/VBoxContainer/Volumen Music"]
+layout_mode = 2
+text = "Volume de Music"
+
+[node name="Control de Audio" type="HSlider" parent="Opcion/VBoxContainer/Volumen Music"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/slider = SubResource("StyleBoxLine_ytr4m")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_l48gv")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_l48gv")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("6_l48gv")
+audio_bus_name = "Music"
+
+[node name="Panatlla Completa" type="HBoxContainer" parent="Opcion/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="Opcion/VBoxContainer/Panatlla Completa"]
+layout_mode = 2
+text = "Pantalla Completa"
+
+[node name="Control de Pantalla Completa" type="CheckButton" parent="Opcion/VBoxContainer/Panatlla Completa"]
+layout_mode = 2
+script = ExtResource("7_ecwwl")
+
+[node name="Escale 3D" type="HBoxContainer" parent="Opcion/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+size_flags_stretch_ratio = 2.32
+theme_override_constants/separation = 47
+
+[node name="Label" type="Label" parent="Opcion/VBoxContainer/Escale 3D"]
+layout_mode = 2
+text = "Escala 3D"
+
+[node name="Control de Escala" type="OptionButton" parent="Opcion/VBoxContainer/Escale 3D"]
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "100%"
+popup/item_0/id = 0
+popup/item_1/text = "75%"
+popup/item_1/id = 1
+popup/item_2/text = "50%"
+popup/item_2/id = 2
+popup/item_3/text = "25%"
+popup/item_3/id = 3
+script = ExtResource("8_kk3ma")
+
+[connection signal="pressed" from="Boton principal/Inicio" to="." method="_on_inicio_pressed"]
+[connection signal="pressed" from="Boton principal/Opciones" to="." method="_on_opciones_pressed"]
+[connection signal="pressed" from="Boton principal/Salir" to="." method="_on_salir_pressed"]
+[connection signal="pressed" from="Opcion/Atras" to="." method="_on_atras_Opciones_pressed"]
+[connection signal="value_changed" from="Opcion/VBoxContainer/Volumen Music/Control de Audio" to="Opcion/VBoxContainer/Volumen Music/Control de Audio" method="_on_value_changed"]
+[connection signal="toggled" from="Opcion/VBoxContainer/Panatlla Completa/Control de Pantalla Completa" to="Opcion/VBoxContainer/Panatlla Completa/Control de Pantalla Completa" method="_on_toggled"]
+[connection signal="item_selected" from="Opcion/VBoxContainer/Escale 3D/Control de Escala" to="Opcion/VBoxContainer/Escale 3D/Control de Escala" method="_on_item_selected"]

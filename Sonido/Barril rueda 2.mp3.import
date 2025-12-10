@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d0srvmgb5s127"
+path="res://.godot/imported/Barril rueda 2.mp3-6e52d1c70d6ed4ea351e4dd60b979e5b.mp3str"
+
+[deps]
+
+source_file="res://Sonido/Barril rueda 2.mp3"
+dest_files=["res://.godot/imported/Barril rueda 2.mp3-6e52d1c70d6ed4ea351e4dd60b979e5b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

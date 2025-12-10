@@ -1,0 +1,63 @@
+[gd_scene load_steps=2 format=3 uid="uid://b72xs15stbk1s"]
+
+[ext_resource type="Script" uid="uid://mqa10wfkn00j" path="res://menu_de_pausa.gd" id="1_ubem7"]
+
+[node name="Menu de Pausa" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_ubem7")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.16470589, 0.16470589, 0.16470589, 0.5058824)
+
+[node name="Reanudar" type="Button" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -92.0
+offset_top = 65.0
+offset_right = 92.0
+offset_bottom = 123.0
+grow_horizontal = 2
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 36
+text = "Reanudar"
+
+[node name="Opcion" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -82.5
+offset_top = -28.5
+offset_right = 82.5
+offset_bottom = 28.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 35
+text = "Opciones"
+
+[node name="Salir" type="Button" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -57.0
+offset_top = -124.0
+offset_right = 57.0
+offset_bottom = -63.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 38
+text = "Salir"
+
+[connection signal="pressed" from="Reanudar" to="." method="_on_reanudar_pressed"]
+[connection signal="pressed" from="Opcion" to="." method="_on_opcion_pressed"]
+[connection signal="pressed" from="Salir" to="." method="_on_salir_pressed"]

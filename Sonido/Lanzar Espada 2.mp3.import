@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cwinijyppkadw"
+path="res://.godot/imported/Lanzar Espada 2.mp3-4a8b7d01225f4cd1922eee332f0c115a.mp3str"
+
+[deps]
+
+source_file="res://Sonido/Lanzar Espada 2.mp3"
+dest_files=["res://.godot/imported/Lanzar Espada 2.mp3-4a8b7d01225f4cd1922eee332f0c115a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

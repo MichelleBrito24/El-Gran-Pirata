@@ -1,0 +1,570 @@
+[gd_scene load_steps=63 format=3 uid="uid://bm2dj5btvldff"]
+
+[ext_resource type="Script" uid="uid://b88o1eyxfp1is" path="res://pirate.gd" id="1_jldns"]
+[ext_resource type="PackedScene" uid="uid://dfnt76m7f3a7u" path="res://espada_giratoria.tscn" id="2_0v05m"]
+[ext_resource type="Texture2D" uid="uid://cteh4g3ohancl" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 01.png" id="2_hvfc7"]
+[ext_resource type="Texture2D" uid="uid://crfyl51rdsi5e" path="res://Texturas/espada fondo.png" id="3_3oed8"]
+[ext_resource type="Texture2D" uid="uid://sb7nik4llr1q" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/18-Air Attack 1/Air Attack 1 01.png" id="3_xfug6"]
+[ext_resource type="Texture2D" uid="uid://b5y43q0t01emy" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/19-Air Attack 2/Air Attack 2 02.png" id="4_a684c"]
+[ext_resource type="Texture2D" uid="uid://bet2k45kge5g" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/22-Sword Spinning/Sword Spinning 04.png" id="4_h3hyo"]
+[ext_resource type="Texture2D" uid="uid://bpgit013cbrnt" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/19-Air Attack 2/Air Attack 2 03.png" id="5_8al2n"]
+[ext_resource type="Texture2D" uid="uid://bacwfj3u6lvio" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/18-Air Attack 1/Air Attack 1 02.png" id="6_ohdww"]
+[ext_resource type="Texture2D" uid="uid://b0s4o5vhf1dem" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/18-Air Attack 1/Air Attack 1 03.png" id="7_8fk5b"]
+[ext_resource type="Texture2D" uid="uid://c0seky1na7ftl" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 01.png" id="8_3oed8"]
+[ext_resource type="Texture2D" uid="uid://b4cc3j7pb3nvt" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 02.png" id="9_h3hyo"]
+[ext_resource type="Texture2D" uid="uid://ccy05m63oloma" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 03.png" id="10_0v05m"]
+[ext_resource type="Texture2D" uid="uid://d38lag8gliry3" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 01.png" id="11_rymq2"]
+[ext_resource type="Texture2D" uid="uid://djj13dlnh7ckl" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 02.png" id="12_cnxed"]
+[ext_resource type="Texture2D" uid="uid://r21mkajevpn2" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 03.png" id="13_ntrno"]
+[ext_resource type="Texture2D" uid="uid://dg2yq0dwqp1vn" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 01.png" id="14_2g4ry"]
+[ext_resource type="Texture2D" uid="uid://bso4lfl0f5tij" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 02.png" id="15_kcbsu"]
+[ext_resource type="Texture2D" uid="uid://kntde00qmedd" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 03.png" id="16_hm8am"]
+[ext_resource type="Texture2D" uid="uid://bv4qcfuvyc7ox" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 01.png" id="17_fcwi7"]
+[ext_resource type="Texture2D" uid="uid://j2sve0mb1a1l" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 02.png" id="18_caaxk"]
+[ext_resource type="Texture2D" uid="uid://dxw2leho8dqnk" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 03.png" id="19_klu3b"]
+[ext_resource type="Texture2D" uid="uid://bxjnyapgmy58u" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 04.png" id="20_l4g3a"]
+[ext_resource type="Texture2D" uid="uid://cmj2i1k32jjpj" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/12-Fall Sword/Fall Sword 01.png" id="21_d44vg"]
+[ext_resource type="Texture2D" uid="uid://45j4c67otqm5" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 01.png" id="22_x31yv"]
+[ext_resource type="Texture2D" uid="uid://dnigp0wmmha17" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 02.png" id="23_ty62q"]
+[ext_resource type="Texture2D" uid="uid://bk5cpj8ki4x60" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 03.png" id="24_q0hi5"]
+[ext_resource type="Texture2D" uid="uid://bvibob8iitg3f" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 04.png" id="25_4bk5a"]
+[ext_resource type="Texture2D" uid="uid://cs4sr3lwdbbds" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 02.png" id="26_6i4ff"]
+[ext_resource type="Texture2D" uid="uid://b7ld52g74xfrg" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 03.png" id="27_ho5sq"]
+[ext_resource type="Texture2D" uid="uid://dn7gk3qqm7854" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 04.png" id="28_1gefd"]
+[ext_resource type="Texture2D" uid="uid://c1objfbs6nu3n" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 05.png" id="29_3x5bb"]
+[ext_resource type="Texture2D" uid="uid://dl8ya5alqpmk0" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 01.png" id="30_2m5pj"]
+[ext_resource type="Texture2D" uid="uid://bce7stsa6f1fe" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 02.png" id="31_6fmnj"]
+[ext_resource type="Texture2D" uid="uid://dy7f1bfqv8885" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 03.png" id="32_kxyu2"]
+[ext_resource type="Texture2D" uid="uid://cxi31bg0py7wk" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/13-Ground Sword/Ground Sword 01.png" id="33_2nw0e"]
+[ext_resource type="Texture2D" uid="uid://cnhrwst8r0exi" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/13-Ground Sword/Ground Sword 02.png" id="34_x6glp"]
+[ext_resource type="Texture2D" uid="uid://fkg1q4aj4qwa" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 01.png" id="35_faoro"]
+[ext_resource type="Texture2D" uid="uid://6skqxl482qqo" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 02.png" id="36_yddqy"]
+[ext_resource type="Texture2D" uid="uid://vhxjgpmpfqjk" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 03.png" id="37_ffoea"]
+[ext_resource type="Texture2D" uid="uid://buua3253jup08" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 04.png" id="38_dqju1"]
+[ext_resource type="Texture2D" uid="uid://cxipn2b76gj6" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 05.png" id="39_tjivh"]
+[ext_resource type="Texture2D" uid="uid://bqo6lm0yg05r3" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 06.png" id="40_b8g0h"]
+[ext_resource type="Texture2D" uid="uid://bwfgq6co80f7p" path="res://skull.png" id="41_hvfc7"]
+[ext_resource type="AudioStream" uid="uid://nb2ykig03tkv" path="res://Sonidos/pixel-jump-319167.mp3" id="42_xfug6"]
+[ext_resource type="AudioStream" uid="uid://4645ktkrbquw" path="res://Sonidos/toink-8bit-84481.mp3" id="43_a684c"]
+[ext_resource type="AudioStream" uid="uid://dnt7bmbtbivbb" path="res://Sonidos/Hit.mp3" id="44_8al2n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hvfc7"]
+
+[sub_resource type="Animation" id="Animation_yrmtw"]
+resource_name = "Air_attack"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("3_xfug6"), ExtResource("4_a684c"), ExtResource("5_8al2n")]
+}
+
+[sub_resource type="Animation" id="Animation_t80e8"]
+resource_name = "Air_attack1"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("3_xfug6"), ExtResource("6_ohdww"), ExtResource("7_8fk5b")]
+}
+
+[sub_resource type="Animation" id="Animation_h2hma"]
+resource_name = "Attack1"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("8_3oed8"), ExtResource("9_h3hyo"), ExtResource("10_0v05m")]
+}
+
+[sub_resource type="Animation" id="Animation_v4kie"]
+resource_name = "Attack2"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("11_rymq2"), ExtResource("12_cnxed"), ExtResource("13_ntrno")]
+}
+
+[sub_resource type="Animation" id="Animation_sqbr0"]
+resource_name = "Attack3"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("14_2g4ry"), ExtResource("15_kcbsu"), ExtResource("16_hm8am")]
+}
+
+[sub_resource type="Animation" id="Animation_j7i7p"]
+resource_name = "Dead"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.56666666, 1.1, 1.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0, 0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.56666666, 1.1, 1.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [ExtResource("17_fcwi7"), ExtResource("18_caaxk"), ExtResource("19_klu3b"), ExtResource("20_l4g3a")]
+}
+
+[sub_resource type="Animation" id="Animation_kjx5a"]
+resource_name = "Fall"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [ExtResource("21_d44vg")]
+}
+
+[sub_resource type="Animation" id="Animation_flkko"]
+resource_name = "Hit"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.23333333, 0.36666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0, 0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.13333334, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [ExtResource("22_x31yv"), ExtResource("23_ty62q"), ExtResource("24_q0hi5"), ExtResource("25_4bk5a")]
+}
+
+[sub_resource type="Animation" id="Animation_sonuw"]
+resource_name = "Idle"
+length = 0.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0, 0, 0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [ExtResource("2_hvfc7"), ExtResource("26_6i4ff"), ExtResource("27_ho5sq"), ExtResource("28_1gefd"), ExtResource("29_3x5bb")]
+}
+
+[sub_resource type="Animation" id="Animation_l58to"]
+resource_name = "Jump"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [ExtResource("30_2m5pj"), ExtResource("31_6fmnj"), ExtResource("32_kxyu2")]
+}
+
+[sub_resource type="Animation" id="Animation_cwcqa"]
+resource_name = "Land"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [ExtResource("33_2nw0e"), ExtResource("34_x6glp")]
+}
+
+[sub_resource type="Animation" id="Animation_lb3lb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [ExtResource("2_hvfc7")]
+}
+
+[sub_resource type="Animation" id="Animation_b1jww"]
+resource_name = "Run"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pirate/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0, 0, 0, 0, 0, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pirate/Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [ExtResource("35_faoro"), ExtResource("36_yddqy"), ExtResource("37_ffoea"), ExtResource("38_dqju1"), ExtResource("39_tjivh"), ExtResource("40_b8g0h")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0wdbw"]
+_data = {
+&"Air_attack": SubResource("Animation_yrmtw"),
+&"Air_attack1": SubResource("Animation_t80e8"),
+&"Attack1": SubResource("Animation_h2hma"),
+&"Attack2": SubResource("Animation_v4kie"),
+&"Attack3": SubResource("Animation_sqbr0"),
+&"Dead": SubResource("Animation_j7i7p"),
+&"Fall": SubResource("Animation_kjx5a"),
+&"Hit": SubResource("Animation_flkko"),
+&"Idle": SubResource("Animation_sonuw"),
+&"Jump": SubResource("Animation_l58to"),
+&"Land": SubResource("Animation_cwcqa"),
+&"RESET": SubResource("Animation_lb3lb"),
+&"Run": SubResource("Animation_b1jww")
+}
+
+[node name="Pirate" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_jldns")
+projectile_scene = ExtResource("2_0v05m")
+empty_charge_texture = ExtResource("3_3oed8")
+full_charge_texture = ExtResource("4_h3hyo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_hvfc7")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_hvfc7")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_0wdbw")
+}
+
+[node name="Barra de vida" type="CanvasLayer" parent="."]
+
+[node name="BoxContainer" type="BoxContainer" parent="Barra de vida"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Skull" type="TextureRect" parent="Barra de vida/BoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/Skull"]
+texture_filter = 2
+position = Vector2(19, 23.000002)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_hvfc7")
+
+[node name="Skull2" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/Skull2"]
+position = Vector2(19, 23.000002)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_hvfc7")
+
+[node name="Skull3" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/Skull3"]
+position = Vector2(19, 23.000002)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_hvfc7")
+
+[node name="Skull4" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/Skull4"]
+position = Vector2(19, 23.000002)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_hvfc7")
+
+[node name="Skull5" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/Skull5"]
+position = Vector2(19, 23.000002)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("41_hvfc7")
+
+[node name="BarraDeHabilidad" type="Control" parent="Barra de vida"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 9.0
+offset_top = 38.0
+offset_right = 31.0
+offset_bottom = 59.0
+
+[node name="ContenedorCargas" type="HBoxContainer" parent="Barra de vida/BarraDeHabilidad"]
+custom_minimum_size = Vector2(2, 2)
+layout_mode = 0
+offset_right = 10.0
+offset_bottom = 10.0
+scale = Vector2(0.5, 0.5)
+
+[node name="CooldownBarra" type="TextureProgressBar" parent="Barra de vida/BarraDeHabilidad"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+max_value = 10.0
+
+[node name="ScoreLabel" type="Label" parent="Barra de vida"]
+offset_left = 298.0
+offset_top = 5.0
+offset_right = 367.0
+offset_bottom = 28.0
+text = "SCORE: 0"
+
+[node name="TimeLabel" type="Label" parent="Barra de vida"]
+offset_left = 524.0
+offset_top = 7.0
+offset_right = 623.0
+offset_bottom = 30.0
+text = " 5:00"
+
+[node name="Tiempo" type="Label" parent="Barra de vida"]
+offset_left = 460.0
+offset_top = 6.0
+offset_right = 523.0
+offset_bottom = 29.0
+text = "Tiempo:"
+
+[node name="InvulnerabilityTimer" type="Timer" parent="."]
+wait_time = 0.2
+
+[node name="Jump" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("42_xfug6")
+volume_db = -5.725
+pitch_scale = 0.71
+
+[node name="Bounce" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("43_a684c")
+volume_db = -13.358
+pitch_scale = 1.37
+
+[node name="Hit" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("44_8al2n")
+
+[node name="RechargeTimer" type="Timer" parent="."]
+
+[node name="GameTimer" type="Timer" parent="."]
+
+[connection signal="timeout" from="InvulnerabilityTimer" to="." method="_on_invulnerability_timer_timeout"]
+[connection signal="timeout" from="RechargeTimer" to="." method="_on_recharge_timer_timeout"]

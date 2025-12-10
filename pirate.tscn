@@ -1,0 +1,596 @@
+[gd_scene load_steps=48 format=3 uid="uid://epshmu5urgy4"]
+
+[ext_resource type="Texture2D" uid="uid://b6md4hxodtcxg" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 01.png" id="1_in5mk"]
+[ext_resource type="PackedScene" uid="uid://dfnt76m7f3a7u" path="res://espada_giratoria.tscn" id="2_6somx"]
+[ext_resource type="Texture2D" uid="uid://d3fptjfkj1788" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 02.png" id="3_7p72j"]
+[ext_resource type="Texture2D" uid="uid://bbutd5sqge5tc" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 03.png" id="4_lmju4"]
+[ext_resource type="Texture2D" uid="uid://flxnp162ke3a" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 04.png" id="5_6mag2"]
+[ext_resource type="Texture2D" uid="uid://da4vv1mc1wlll" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 05.png" id="6_u5tq0"]
+[ext_resource type="Texture2D" uid="uid://5enc45mntkdy" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 01.png" id="7_30xwr"]
+[ext_resource type="Texture2D" uid="uid://cmgcwy5j6n2cg" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 02.png" id="8_jfc56"]
+[ext_resource type="Texture2D" uid="uid://fq521tb3e31x" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 03.png" id="9_7e575"]
+[ext_resource type="Texture2D" uid="uid://bhtmuyj7qpfl5" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 04.png" id="10_vlsrq"]
+[ext_resource type="Texture2D" uid="uid://cprcatdmrabtv" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 05.png" id="11_ot43m"]
+[ext_resource type="Texture2D" uid="uid://dumd2gjm8ia77" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 06.png" id="12_mx2r3"]
+[ext_resource type="Texture2D" uid="uid://b5wvef21dyij7" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 01.png" id="13_30xwr"]
+[ext_resource type="Texture2D" uid="uid://brgu24a0htpbk" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 02.png" id="14_jfc56"]
+[ext_resource type="Texture2D" uid="uid://cf8br1fe3sr20" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 03.png" id="15_7e575"]
+[ext_resource type="Texture2D" uid="uid://crto5x0mliqlq" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/12-Fall Sword/Fall Sword 01.png" id="16_vlsrq"]
+[ext_resource type="Texture2D" uid="uid://fpiqdm8xjj3u" path="res://Skull.png" id="17_jfc56"]
+[ext_resource type="Texture2D" uid="uid://bd2ciusogagln" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 01.png" id="17_ot43m"]
+[ext_resource type="Texture2D" uid="uid://dlqibbkid8gyd" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 02.png" id="18_mx2r3"]
+[ext_resource type="Texture2D" uid="uid://d0qwxjyctbe05" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 03.png" id="19_yuhxm"]
+[ext_resource type="Texture2D" uid="uid://c8a2ifry47vcq" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 01.png" id="20_p77jh"]
+[ext_resource type="Texture2D" uid="uid://c8dpqlf6knhsg" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 02.png" id="21_d4dqf"]
+[ext_resource type="Texture2D" uid="uid://cl10516smadw3" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 03.png" id="22_t854m"]
+[ext_resource type="Texture2D" uid="uid://bwdxm5bf32iy4" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 04.png" id="23_g40xq"]
+[ext_resource type="Texture2D" uid="uid://661wqj3up6q8" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 01.png" id="24_auunh"]
+[ext_resource type="Texture2D" uid="uid://re3o6km6ftv1" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 02.png" id="25_dyp3y"]
+[ext_resource type="Texture2D" uid="uid://bgd0cugiy45vq" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 03.png" id="26_blxyk"]
+[ext_resource type="Texture2D" uid="uid://dfc7yvnf8efiu" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 04.png" id="27_l554o"]
+[ext_resource type="Texture2D" uid="uid://dlb36ndp3xso0" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 01.png" id="28_d7pcu"]
+[ext_resource type="Texture2D" uid="uid://dcvsr5w4twin1" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 02.png" id="29_4pgvt"]
+[ext_resource type="Texture2D" uid="uid://dv5nsw4m3l1l5" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 03.png" id="30_0crnw"]
+[ext_resource type="Texture2D" uid="uid://ulmnmictvc5o" path="res://Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 04.png" id="31_0liha"]
+[ext_resource type="AudioStream" uid="uid://cbqlsva1wyrds" path="res://Sonido/salto.mp3" id="33_0liha"]
+[ext_resource type="AudioStream" uid="uid://bpt5yhcasric3" path="res://Sonido/rebote.mp3" id="34_6somx"]
+[ext_resource type="AudioStream" uid="uid://b35fmtn51ub1" path="res://Sonido/Toque de personaje.mp3" id="35_68cly"]
+
+[sub_resource type="GDScript" id="GDScript_0liha"]
+script/source = "extends CharacterBody2D
+
+
+const SPEED = 300.0
+const JUMP_VELOCITY = -480.0
+@onready var recharge_timer = $RechargeTimer
+@onready var animationplayer=$AnimationPlayer
+@onready var sprite2D=$Sprite2D
+@onready var invulnerability_timer = $InvulnerabilityTimer
+@onready var jumpsound = $Jump
+@onready var Bounce =$Bounce
+@onready var hit =$Hit
+@export var projectile_scene: PackedScene
+var Heart_list : Array [TextureRect]
+var Healt = 5
+var is_invulnerable = false
+var is_dead = false
+var is_attacking = false
+# --- Referencias al HUD de Habilidad ---
+# Asegúrate de que estos nombres de nodo coincidan con tu escena HUD
+@onready var cooldown_bar: TextureProgressBar = $BarraDeHabilidad/CooldownBarra
+@onready var charge_icons_container: HBoxContainer = $BarraDeHabilidad/ContenedorCargas
+# --- Sistema de Carga/Cooldown ---
+const MAX_CHARGES = 3
+const BASE_RECHARGE_TIME = 3.0 # Segundos que tarda en recargar una espada
+const KILL_REDUCTION = 2.0     # Reducción de tiempo (en segundos) por eliminar a un enemigo
+var current_charges = MAX_CHARGES
+func _physics_process(delta: float) -> void:
+
+	if not is_on_floor():
+		velocity += get_gravity() * delta
+
+	# salto.
+	if Input.is_action_just_pressed(\"ui_accept\") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+		jumpsound.play()
+	# ataque
+	if Input.is_action_just_pressed(\"attack\"):
+		attack()
+	# Movimiento
+	var direction := Input.get_axis(\"ui_left\", \"ui_right\")
+	if direction:
+		velocity.x = direction * SPEED
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
+
+	move_and_slide()
+	
+	animations(direction)
+	if direction == 1:
+		sprite2D.flip_h =false
+	elif direction == -1:
+		sprite2D.flip_h =true
+func attack():
+	if is_attacking or current_charges <= 0:
+		return
+	prints(\"atacando\")
+	current_charges -= 1
+	if recharge_timer.is_stopped():
+		recharge_timer.start(BASE_RECHARGE_TIME)
+	is_attacking = true
+	create_projectile()
+	animationplayer.play(\"Attack1\")
+	await animationplayer.animation_finished
+	is_attacking = false
+
+
+#proyectil
+func create_projectile():
+	if projectile_scene == null:
+		return
+		
+	var sword_instance = projectile_scene.instantiate()
+	
+	# Dirección basada en hacia dónde mira el jugador
+	var dir = 1
+	if sprite2D.flip_h: dir = -1
+	sword_instance.direction = dir
+	
+	# Posición inicial (ajustada para que no salga del centro exacto)
+	var offset_x = 40 # Ajusta este valor en el editor si es necesario
+	var spawn_pos = global_position
+	spawn_pos.x += dir * offset_x
+	sword_instance.global_position = spawn_pos
+	
+	# Añadir la espada a la escena principal
+	get_parent().add_child(sword_instance)
+		
+func animations(direction):
+	var current = animationplayer.current_animation
+	if (current == \"Hit\" or current == \"Dead\" or current == \"Attack1\") and animationplayer.is_playing():
+		return
+
+	if is_on_floor():
+		if direction == 0:	
+			animationplayer.play(\"Idle\")
+		else:
+			animationplayer.play(\"Run\")
+	else:
+		if velocity.y < 0:
+			animationplayer.play(\"Jump\")
+		elif velocity.y > 0:
+			animationplayer.play(\"Fall\")
+			
+	if (animationplayer.current_animation == \"Hit\" or animationplayer.current_animation == \"Dead\") and animationplayer.is_playing():
+		return
+	if is_on_floor():
+		if direction == 0:	
+			animationplayer.play(\"Idle\")
+		else:
+			animationplayer.play(\"Run\")
+			
+	else:
+		if velocity.y<0:
+			animationplayer.play(\"Jump\")
+		elif velocity.y>0:
+			animationplayer.play(\"Fall\")
+
+
+
+func _ready() -> void:
+	var Hearts_Parent = $\"Barra de vida/BoxContainer\"
+	for child in Hearts_Parent.get_children():
+		if child is TextureRect:
+			Heart_list.append(child)
+	Update_Heart_Display() # Mostrar la vida inicial
+
+#recibir daño
+func take_damage():
+	if not is_invulnerable:
+		if Healt > 0:
+			Healt -= 1
+			$AnimationPlayer.play(\"Hit\")
+			hit.play()
+	is_invulnerable = true
+	invulnerability_timer.start() # Inicia el temporizador
+	
+	Update_Heart_Display() # Actualiza la UI
+	if Healt <= 0:
+		die()
+
+#Muerte
+func die():
+	if is_dead:
+		return
+	is_dead = true
+	
+	# Reproducir animación
+	$AnimationPlayer.play(\"Dead\")
+	
+	# DETENER TODO EL MOVIMIENTO (IMPORTANTE)
+	velocity = Vector2.ZERO # Frena en seco (X e Y)
+	
+	# Desactivar físicas (Esto apaga la gravedad y el movimiento)
+	set_physics_process(false) 
+	
+	$CollisionShape2D.set_deferred(\"disabled\", true) 
+	
+	# 5. Esperar los 2 segundos
+	await $AnimationPlayer.animation_finished
+	
+	if get_tree():
+		get_tree().reload_current_scene()
+	
+func Update_Heart_Display():
+	for i in range(Heart_list.size()):
+		Heart_list[i].visible = i < Healt
+
+func _on_invulnerability_timer_timeout() -> void:
+	is_invulnerable = false # Desactiva el estado de invulnerabilidad
+
+#rebote
+func bounce():
+	# Usamos tu variable de salto existente para impulsarlo
+	velocity.y = JUMP_VELOCITY
+	Bounce.play()
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	die()
+
+
+func _on_recharge_timer_timeout() -> void:
+	current_charges += 1
+	if current_charges < MAX_CHARGES:
+		recharge_timer.start(BASE_RECHARGE_TIME)
+	
+	else:
+		pass # se detiene si esta lleno el medidor
+	
+func apply_cooldown_reduction(reduction_amount: float):
+	if current_charges >= MAX_CHARGES:
+		return # No se puede reducir si ya está lleno.
+		
+	if recharge_timer.is_running():
+		var remaining_time = recharge_timer.time_left
+		
+		# Calcula el nuevo tiempo restante
+		var new_time = max(0.0, remaining_time - reduction_amount)
+		
+		recharge_timer.stop()
+		
+		if new_time == 0.0:
+			_on_recharge_timer_timeout()
+		else:
+			# Reiniciar el Timer con el tiempo reducido
+			recharge_timer.start(new_time)
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ot43m"]
+size = Vector2(20, 23)
+
+[sub_resource type="Animation" id="Animation_d4dqf"]
+resource_name = "Attack 1"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [ExtResource("17_ot43m"), ExtResource("18_mx2r3"), ExtResource("19_yuhxm")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.033333335, 0.13333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_d7pcu"]
+resource_name = "Dead Hit"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.53333336, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("24_auunh"), ExtResource("25_dyp3y"), ExtResource("26_blxyk"), ExtResource("27_l554o")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.23333335, 0.53333336, 0.8666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_mx2r3"]
+resource_name = "Fall"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("16_vlsrq")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_auunh"]
+resource_name = "Hit"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.1, 0.2, 0.3, 0.40000004),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("20_p77jh"), ExtResource("21_d4dqf"), ExtResource("22_t854m"), ExtResource("23_g40xq")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.06666667, 0.16666667, 0.26666668, 0.36666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_6somx"]
+resource_name = "Hit Sword"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("28_d7pcu"), ExtResource("29_4pgvt"), ExtResource("30_0crnw"), ExtResource("31_0liha")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_yuhxm"]
+resource_name = "Idle"
+length = 0.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_in5mk"), ExtResource("3_7p72j"), ExtResource("4_lmju4"), ExtResource("5_6mag2"), ExtResource("6_u5tq0")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.16666669, 0.26666668, 0.36666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_ot43m"]
+resource_name = "Jump"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [ExtResource("13_30xwr"), ExtResource("14_jfc56"), ExtResource("15_7e575")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_l6vmo"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_in5mk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_p77jh"]
+resource_name = "Run"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 0.19999999, 0.3, 0.39999998, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("7_30xwr"), ExtResource("8_jfc56"), ExtResource("9_7e575"), ExtResource("10_vlsrq"), ExtResource("11_ot43m"), ExtResource("12_mx2r3")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.033333335, 0.06666667, 0.16666667, 0.26666668, 0.36666667, 0.46666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 0, 0, 0, 0, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d4dqf"]
+_data = {
+&"Attack 1": SubResource("Animation_d4dqf"),
+&"Dead Hit": SubResource("Animation_d7pcu"),
+&"Fall": SubResource("Animation_mx2r3"),
+&"Hit": SubResource("Animation_auunh"),
+&"Hit Sword": SubResource("Animation_6somx"),
+&"Idle": SubResource("Animation_yuhxm"),
+&"Jump": SubResource("Animation_ot43m"),
+&"RESET": SubResource("Animation_l6vmo"),
+&"Run": SubResource("Animation_p77jh")
+}
+
+[node name="Pirate" type="CharacterBody2D"]
+script = SubResource("GDScript_0liha")
+projectile_scene = ExtResource("2_6somx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_in5mk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_ot43m")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_d4dqf")
+}
+movie_quit_on_finish = true
+
+[node name="Barra de vida" type="CanvasLayer" parent="."]
+
+[node name="BoxContainer" type="BoxContainer" parent="Barra de vida"]
+offset_left = 11.0
+offset_top = 12.0
+offset_right = 102.0
+offset_bottom = 52.0
+
+[node name="TextureRect" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/TextureRect"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_jfc56")
+
+[node name="TextureRect2" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/TextureRect2"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_jfc56")
+
+[node name="TextureRect3" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/TextureRect3"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_jfc56")
+
+[node name="TextureRect4" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/TextureRect4"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_jfc56")
+
+[node name="TextureRect5" type="TextureRect" parent="Barra de vida/BoxContainer"]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Barra de vida/BoxContainer/TextureRect5"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("17_jfc56")
+
+[node name="InvulnerabiliyTimer" type="Timer" parent="."]
+wait_time = 0.2
+
+[node name="Jump" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("33_0liha")
+
+[node name="Bounce" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("34_6somx")
+
+[node name="Hit" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("35_68cly")
+
+[node name="RechargeTimer" type="Timer" parent="."]
+
+[connection signal="timeout" from="InvulnerabiliyTimer" to="." method="_on_invulnerabiliy_timer_timeout"]
+[connection signal="timeout" from="RechargeTimer" to="." method="_on_recharge_timer_timeout"]
